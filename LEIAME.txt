@@ -1,0 +1,24 @@
+SEGURANÇA DE INFORMAÇÃO
+Fundamentos, criptografia, gestão de riscos e LGPD
+MATERIAL COMPLEMENTAR
+Sérgio Francisco Tavares de Oliveira Mendonça
+
+CONTEÚDO
+  slides/           slides das Aulas 01 a 23 e dois estudos dirigidos, em PDF, por capítulo
+  notebooks/        notebooks dos Capítulos 1 e 2 do livro
+  atividades/       captura de tráfego sintética usada na atividade da Aula 17
+  requirements.txt  bibliotecas usadas
+
+COMO USAR
+  Descompacte sem mudar a estrutura das pastas. A instalação das ferramentas está no
+  Apêndice B do livro, e a abertura dos notebooks, no Apêndice C.
+  Use as ferramentas apenas em ambiente próprio ou autorizado.
+
+LICENÇA DESTE MATERIAL
+  (c) 2027 Sérgio Francisco Tavares de Oliveira Mendonça.
+  Licença Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0):
+  https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br
+  A licença não alcança o texto do livro nem conteúdo de terceiros citado nos materiais.
+
+DOI
+  [DOI do material complementar]

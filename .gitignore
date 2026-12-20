@@ -1,0 +1,17 @@
+# nunca publicar: fontes, provas, gabaritos e soluções
+*.md
+!/README.md
+*.tex
+*gabarit*
+*prova*
+*solucao*
+*solucoes*
+fontes/
+gerador*
+gabarito-professor/
+
+# gerados na execução dos notebooks
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.zip

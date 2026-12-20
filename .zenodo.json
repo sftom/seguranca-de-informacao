@@ -1,0 +1,22 @@
+{
+  "title": "Segurança de Informação: material complementar",
+  "description": "Slides das Aulas 01 a 23, dois estudos dirigidos, notebooks dos Capítulos 1 e 2 e uma captura de tráfego sintética que acompanham o livro Segurança de Informação: Fundamentos, criptografia, gestão de riscos e LGPD (Edição do autor, Garanhuns, 2027).",
+  "upload_type": "lesson",
+  "creators": [
+    {
+      "name": "Mendonça, Sérgio Francisco Tavares de Oliveira",
+      "orcid": "0000-0002-0739-9339"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-nc-4.0",
+  "language": "por",
+  "keywords": [
+    "segurança da informação",
+    "criptografia",
+    "gestão de riscos",
+    "LGPD",
+    "controle de acesso",
+    "resposta a incidentes"
+  ]
+}

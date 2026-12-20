@@ -21,4 +21,4 @@ LICENÇA DESTE MATERIAL
   A licença não alcança o texto do livro nem conteúdo de terceiros citado nos materiais.
 
 DOI
-  [DOI do material complementar]
+  https://doi.org/10.5281/zenodo.25464414

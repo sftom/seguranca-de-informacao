@@ -2,6 +2,8 @@
 
 Material do livro **Segurança de Informação: Fundamentos, criptografia, gestão de riscos e LGPD**, de Sérgio Francisco Tavares de Oliveira Mendonça (Edição do autor, Garanhuns, 2027).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25464414.svg)](https://doi.org/10.5281/zenodo.25464414)
+
 ## Conteúdo
 
 | Pasta ou arquivo | O que há |
